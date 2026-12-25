@@ -76,4 +76,4 @@ I learned how to perform Excel operations using code, specifically Python
 ## About
 
 Built in December 2026 by a finance student in Nairobi.
-[Your LinkedIn link]
+[https://www.linkedin.com/in/malovakeith1/]
