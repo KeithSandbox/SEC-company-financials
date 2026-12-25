@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.vscode/
+~$*.xlsx
+.DS_Store
+
+# private details and saved data
+sec_config.py
+cache/
+
+# generated files
+company_summary.csv
+company_financials_report.xlsx
