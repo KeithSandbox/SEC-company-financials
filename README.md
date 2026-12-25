@@ -57,7 +57,7 @@ Please read the SEC's current guidance on automated access before use.
 
 ## Limitations
 
-- US-GAAP data only. Banks, insurers and foreign filers may need extra tags
+- US-GAAP data only. Banks, insurers, and foreign filers may need extra tags
 - Net income uses the `NetIncomeLoss` tag (attributable to the parent)
 - Different fiscal year-ends are not aligned
 - A company that changes tags or restates may show surprises
@@ -65,7 +65,7 @@ Please read the SEC's current guidance on automated access before use.
 
 ## What I learned
 
-[I learned how to perform Excel operations using code, specifically Python]
+I learned how to perform Excel operations using code, specifically Python
 
 ## Next steps
 
